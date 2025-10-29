@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome - Acme Corp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color:#f8f9fb;">
+      <div class="container">
+        <a class="navbar-brand" href="#"><strong>Acme Corp</strong></a>
+        <div>
+          <a class="btn btn-outline-primary" th:href="@{/logout}">Logout</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="card shadow-sm p-4">
+            <h2 class="mb-3">Welcome, <span th:text="${username}">User</span>!</h2>
+            <p class="text-muted">You have successfully logged in to the Acme Corp demo portal.</p>
+            <hr>
+            <p>Use the navigation or logout when you're finished.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
